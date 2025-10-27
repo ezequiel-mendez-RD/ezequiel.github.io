@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 10</title>
+    <script defer src="main.js">
+       
+    </script>
+</head>
+<body>
+    <div >
+        <h1> Botón de hacer click</h1>
+        <input type="button" onclick="avisar()" value="Haz click aquí"></input>
+    </div>
+    <hr>
+
+    <div>
+        <img src="https://acortar.link/VXSpio" id="imagen">
+        <br>
+        <input type="button" onclick="cambiar()" value="Cambiar imagen">
+    </div>
+    <hr>
+    <div>
+        <label for="fecha">Fecha:</label>
+        <br>
+        <input type="date" id="edad" name="fecha">
+        <input type="button" value="Comprobar edad" onclick="calcularEdad()"> 
+        <input type="button" value="Tu cumpleaños" onclick="calcularCumpleannos()">
+    </div>
+    <style>
+        div {
+            border: 2px solid black;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            width: 60%;
+        }
+
+        img {
+            width: 30%;
+            margin: 10px;
+        }
+
+        input {
+            margin-bottom: 15px;
+            margin-left: 15px;
+            padding: 12px;
+            color: white;
+            background-color: rgba(78, 177, 177, 0.678);
+        }
+
+        h1 {
+            padding-left: 15px;
+        }
+
+        label {
+            padding-left: 15px;
+        }
+    </style>
+</body>
+</html>
